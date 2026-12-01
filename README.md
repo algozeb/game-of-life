@@ -1,33 +1,57 @@
-# Terminal Cellular Automaton Engine
 
-An advanced, feature-rich implementation of Conway’s Game of Life running entirely in the command-line interface. Built with a clean separation of concerns, modern object-oriented principles, dynamic terminal auto-sizing, and live interactive controls.
+# 🎮 Conway's Game of Life
 
-![Python Version](https://img.shields.io/badge/python-3.8%2B-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
-![Status](https://img.shields.io/badge/status-active-success.svg)
+An interactive Python implementation of Conway's Game of Life, a cellular automaton created by mathematician John Conway.
 
----
+## 🌟 Features
 
-## 🚀 Key Features
+- Dynamic grid simulation
+- Interactive controls
+- Pattern presets
+- Real-time population statistics
+- Generation tracking
+- Toroidal boundaries (if enabled in the implementation)
 
-- **Modular Architecture:** Clean software design separated across core logic modules (`grid.py`, `engine.py`, `main.py`).
-- **Dynamic Terminal Sizing:** Automatically detects terminal dimensions and scales the simulation grid to fit any window size safely.
-- **Cross-Platform Support:** Native ANSI color escape code handling for smooth, glowing Matrix-green rendering across Windows, macOS, and Linux.
-- **Interactive Runtime Controls:** Pause, resume, speed up, or slow down the simulation live in real-time using non-blocking keyboard inputs (`SPACE`, `+`, `-`, `Q`).
-- **Pattern Presets:** Selectable startup presets including Random Chaos, Travelling Gliders, and Pulsar Oscillators.
-- **Toroidal Grid Physics:** Edge-wrapping boundaries ensuring cellular shapes never clip or die prematurely at walls.
-- **Live HUD Dashboard:** Real-time generation counting, active population tracking, and peak population metrics.
-- **Automated Unit Tests:** Includes a dedicated unit test suite (`test_engine.py`) verifying neighbor calculations and rule state transitions.
+## 🧠 How It Works
 
----
+Each cell can be either Alive or Dead.
 
-## 🛠️ Project Structure
+The simulation follows four rules:
 
-```text
-game_of_life/
-│
-├── grid.py         # Grid initialization, pattern presets, and neighbor counting
-├── engine.py       # Conway's Game of Life state transition rules
-├── main.py         # Real-time CLI rendering loop and live keyboard listener
-├── test_engine.py  # Automated unit test suite
-└── README.md       # Project documentation
+1. Underpopulation: A living cell with fewer than two living neighbours dies.
+2. Survival: A living cell with two or three living neighbours survives.
+3. Overpopulation: A living cell with more than three living neighbours dies.
+4. Reproduction: A dead cell with exactly three living neighbours becomes alive.
+
+## ⚙️ Algorithm
+
+1. Initialize the grid.
+2. Count the live neighbours of each cell.
+3. Apply the four rules.
+4. Generate the next state.
+5. Repeat the process.
+
+## ⏱️ Complexity
+
+For a grid with R rows and C columns:
+
+Time Complexity: O(R × C) per generation.
+
+Space Complexity: O(R × C) when using a separate next-generation grid.
+
+## 🛠️ Technologies
+
+- Python
+- Object-Oriented Programming
+- Algorithms
+- Terminal Interface
+
+## 📸 Demo
+
+Screenshots and GIF demonstrations will be added here.
+
+## 👩‍💻 Author
+
+Hritrisha
+
+[GitHub Profile](https://github.com/algozeb)
